@@ -1,0 +1,41 @@
+###
+POST http://localhost:8080/api/categories
+Content-Type: application/json
+
+{
+  "name": "Electronicsy"
+}
+
+
+
+
+
+###
+GET http://localhost:8080/api/categories
+Content-Type: application/json
+
+
+
+
+
+###
+GET http://localhost:8080/api/categories/2
+Content-Type: application/json
+
+
+
+
+###
+PUT http://localhost:8080/api/categories/1
+Content-Type: application/json
+
+{
+  "name": "Electronic Devices"
+}
+
+
+
+
+###
+DELETE http://localhost:8080/api/categories/2
+Content-Type: application/json

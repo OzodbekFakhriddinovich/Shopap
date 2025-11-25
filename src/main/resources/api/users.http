@@ -1,0 +1,60 @@
+###
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "fullName": "Ozodbek Jalolov",
+  "phone": "998977523717",
+  "balance": 100000.0
+}
+
+
+
+
+###
+GET http://localhost:8080/api/users
+Content-Type: application/json
+
+
+
+###
+GET http://localhost:8080/api/users/1
+Content-Type: application/json
+
+
+
+###
+PUT http://localhost:8080/api/users/1
+Content-Type: application/json
+
+{
+  "fullName": "Ozodbek J.",
+  "phone": "998901234567",
+  "balance": 150000.0
+}
+
+
+
+###
+DELETE http://localhost:8080/api/users/2
+Content-Type: application/json
+
+
+
+###
+POST http://localhost:8080/api/users/deposit
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "amount": 50000.0
+}
+
+
+
+
+###
+GET http://localhost:8080/api/users/1/deposits
+Content-Type: application/json
+
+

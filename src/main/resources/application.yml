@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: Shop
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Test
+    username: test
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  server:
+    servlet:
+      context-path: /
+    port: 8080

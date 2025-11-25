@@ -1,0 +1,45 @@
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Laptop test",
+  "price": 1500,
+  "quantity": 10,
+  "categoryId": 3
+}
+
+
+
+
+###
+GET http://localhost:8080/api/products
+Content-Type: application/json
+
+
+
+
+
+###
+GET http://localhost:8080/api/products/1
+Content-Type: application/json
+
+
+
+
+###
+PUT http://localhost:8080/api/products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Laptop Pro",
+  "price": 1800,
+  "quantity": 8,
+  "categoryId": 4
+}
+
+###
+DELETE http://localhost:8080/api/products/1
+Content-Type: application/json
